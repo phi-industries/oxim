@@ -181,7 +181,7 @@ catalogs:
       version: 5.3.1
     '@lucide/vue':
       specifier: ^1.92.0
-      version: 1.92.0
+      version: 1.96.0
     '@napi-rs/image':
       specifier: ^1.16.1
       version: 1.16.1
@@ -264,7 +264,7 @@ importers:
         version: 5.3.1
       '@lucide/vue':
         specifier: 'catalog:'
-        version: 1.92.0(vue@3.5.48(typescript@6.0.3))
+        version: 1.96.0(vue@3.5.48(typescript@6.0.3))
       '@pierre/highlights':
         specifier: 'catalog:'
         version: 0.7.0
@@ -279,14 +279,14 @@ importers:
         version: 3.5.48(typescript@6.0.3)
       vuesho:
         specifier: ^0.3.2
-        version: 0.3.2(@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7)
+        version: 0.3.2(@lucide/vue@1.96.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7)
     devDependencies:
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.12
       '@vuesho/typescript':
         specifier: 'catalog:'
-        version: 0.3.0(@oxc-project/types@0.161.0)(typescript@6.0.3)(vue@3.5.48(typescript@6.0.3))(vuesho@0.3.2(@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7))
+        version: 0.3.0(@oxc-project/types@0.161.0)(typescript@6.0.3)(vue@3.5.48(typescript@6.0.3))(vuesho@0.3.2(@lucide/vue@1.96.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7))
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -788,8 +788,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@lucide/vue@1.92.0':
-    resolution: {integrity: sha512-g37eh1FB/kEze7/wMzWtlugd/sbYkFN2mvSMARAP+ecpo0PdzA2MnazH/9VoE1kp01nedh4Nc5OYnbMGSO689Q==}
+  '@lucide/vue@1.96.0':
+    resolution: {integrity: sha512-d7vCKQX8XcYbZHMWEn26w2hkc4uWuqKypY7ig8lt7TSixmMhM0itGukE7M7MM00Jq6ImmwsZozTzpAPRy7vjYg==}
     peerDependencies:
       vue: '>=3.0.1'
 
@@ -3086,7 +3086,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3))':
+  '@lucide/vue@1.96.0(vue@3.5.48(typescript@6.0.3))':
     dependencies:
       vue: 3.5.48(typescript@6.0.3)
 
@@ -3944,13 +3944,13 @@ snapshots:
 
   '@vue/shared@3.5.48': {}
 
-  '@vuesho/typescript@0.3.0(@oxc-project/types@0.161.0)(typescript@6.0.3)(vue@3.5.48(typescript@6.0.3))(vuesho@0.3.2(@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7))':
+  '@vuesho/typescript@0.3.0(@oxc-project/types@0.161.0)(typescript@6.0.3)(vue@3.5.48(typescript@6.0.3))(vuesho@0.3.2(@lucide/vue@1.96.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7))':
     dependencies:
       '@fumari/oxc-wasm': 0.1.0(@oxc-project/types@0.161.0)
       typescript: 6.0.3
       vue: 3.5.48(typescript@6.0.3)
       vue-component-meta: 3.4.1(typescript@6.0.3)
-      vuesho: 0.3.2(@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7)
+      vuesho: 0.3.2(@lucide/vue@1.96.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7)
     transitivePeerDependencies:
       - '@oxc-project/types'
 
@@ -4839,7 +4839,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  vuesho@0.3.2(@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7):
+  vuesho@0.3.2(@lucide/vue@1.96.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7):
     dependencies:
       '@fumari/image-size': 0.1.1
       '@pierre/highlights': 0.6.0
@@ -4864,7 +4864,7 @@ snapshots:
       vue: 3.5.48(typescript@6.0.3)
       yaml: 2.9.1
     optionalDependencies:
-      '@lucide/vue': 1.92.0(vue@3.5.48(typescript@6.0.3))
+      '@lucide/vue': 1.96.0(vue@3.5.48(typescript@6.0.3))
       '@shikijs/types': 4.6.0
       '@types/hast': 3.0.5
       sharp: 0.35.5(@types/node@26.6.12)

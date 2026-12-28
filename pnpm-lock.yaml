@@ -199,7 +199,7 @@ catalogs:
       version: 0.3.0
     effect:
       specifier: ^4.2.1
-      version: 4.2.1
+      version: 4.2.2
     fontaine:
       specifier: ^1.1.1
       version: 1.1.1
@@ -301,7 +301,7 @@ importers:
     dependencies:
       '@effect/platform-node':
         specifier: 'catalog:'
-        version: 4.2.1(effect@4.2.1)(redis@6.3.0(@node-rs/xxhash@1.7.8))
+        version: 4.2.1(effect@4.2.2)(redis@6.3.0(@node-rs/xxhash@1.7.8))
       '@oxim/core':
         specifier: workspace:*
         version: link:../../packages/core
@@ -310,7 +310,7 @@ importers:
         version: link:../../packages/utils
       effect:
         specifier: 'catalog:'
-        version: 4.2.1
+        version: 4.2.2
       picocolors:
         specifier: 'catalog:'
         version: 1.1.1
@@ -332,14 +332,14 @@ importers:
         version: 1.16.1
       effect:
         specifier: 'catalog:'
-        version: 4.2.1
+        version: 4.2.2
     devDependencies:
       '@effect/platform-node':
         specifier: 'catalog:'
-        version: 4.2.1(effect@4.2.1)(redis@6.3.0(@node-rs/xxhash@1.7.8))
+        version: 4.2.1(effect@4.2.2)(redis@6.3.0(@node-rs/xxhash@1.7.8))
       '@effect/vitest':
         specifier: 'catalog:'
-        version: 4.2.2(effect@4.2.1)(vitest@5.1.2)
+        version: 4.2.2(effect@4.2.2)(vitest@5.1.2)
       '@types/node':
         specifier: 'catalog:'
         version: 22.20.8
@@ -351,11 +351,11 @@ importers:
     dependencies:
       effect:
         specifier: 'catalog:'
-        version: 4.2.1
+        version: 4.2.2
     devDependencies:
       '@effect/vitest':
         specifier: 'catalog:'
-        version: 4.2.2(effect@4.2.1)(vitest@5.1.2)
+        version: 4.2.2(effect@4.2.2)(vitest@5.1.2)
       '@types/node':
         specifier: 'catalog:'
         version: 22.20.8
@@ -1965,8 +1965,8 @@ packages:
   dom-accessibility-api@0.5.16:
     resolution: {integrity: sha512-X7BJ2yElsnOJ30pZF4uIIDfBEVgF4XEBxL9Bxhy6dnrm5hkzqmsWHGTiHqRiITNhMyFLyAiWndIJP7Z1NTteDg==}
 
-  effect@4.2.1:
-    resolution: {integrity: sha512-8iAVVp7ERkoZ/UnvdLryTMv84qJZTdcBHDJgKuPWsfZNrIvcE+otuWtFeEXvobvCmJqoJ++V18Va7ZjNbF2+xw==}
+  effect@4.2.2:
+    resolution: {integrity: sha512-iYBilUlMJY+NaRfUTB9XmljxG4Dm/q7NDTo6CP5qocYvB91+3XzcFtJnVxKHqU09HZ509TxPtQegXad6Uqnrpg==}
 
   enhanced-resolve@5.26.0:
     resolution: {integrity: sha512-9vhedylFonb2YGogzUKX6+Ja72gOJbN1QHAqdrvqLwhdl/QWbKopzoUC9EbQNVsAns/bx/4uyqalrQAoy1IByw==}
@@ -2836,19 +2836,19 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 1.0.5
 
-  '@effect/platform-node-shared@4.2.1(effect@4.2.1)':
+  '@effect/platform-node-shared@4.2.1(effect@4.2.2)':
     dependencies:
       '@types/ws': 8.18.2
-      effect: 4.2.1
+      effect: 4.2.2
       ws: 8.23.2
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.3.0(@node-rs/xxhash@1.7.8))':
+  '@effect/platform-node@4.2.1(effect@4.2.2)(redis@6.3.0(@node-rs/xxhash@1.7.8))':
     dependencies:
-      '@effect/platform-node-shared': 4.2.1(effect@4.2.1)
-      effect: 4.2.1
+      '@effect/platform-node-shared': 4.2.1(effect@4.2.2)
+      effect: 4.2.2
       redis: 6.3.0(@node-rs/xxhash@1.7.8)
       undici: 8.14.1
     transitivePeerDependencies:
@@ -2886,9 +2886,9 @@ snapshots:
       '@effect/tsgo-win32-arm64': 0.78.0
       '@effect/tsgo-win32-x64': 0.78.0
 
-  '@effect/vitest@4.2.2(effect@4.2.1)(vitest@5.1.2)':
+  '@effect/vitest@4.2.2(effect@4.2.2)(vitest@5.1.2)':
     dependencies:
-      effect: 4.2.1
+      effect: 4.2.2
       vitest: 5.1.2(@types/node@22.20.8)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@22.20.8)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1)
 
   '@emnapi/core@1.11.3':
@@ -4057,7 +4057,7 @@ snapshots:
 
   dom-accessibility-api@0.5.16: {}
 
-  effect@4.2.1: {}
+  effect@4.2.2: {}
 
   enhanced-resolve@5.26.0:
     dependencies:

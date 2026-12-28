@@ -11,7 +11,7 @@ catalog:
   '@lucide/vue': ^1.92.0
   '@pierre/highlights': ^0.7.0
   '@vuesho/typescript': ^0.3.0
-  '@effect/tsgo': 0.78.0
+  '@effect/tsgo': 0.80.0
   '@tobyngn/tsconfig': ^1.0.1
   '@effect/platform-node': ^4.2.1
   '@effect/vitest': ^4.2.1

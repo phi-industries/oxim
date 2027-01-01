@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+vp_env="$HOME/.config/vite-plus/env"
+[[ -f "$vp_env" ]] || exit 0
+
+for profile in "$HOME/.bash_profile" "$HOME/.bashrc"; do
+  if ! grep -Fqx ". \"$vp_env\"" "$profile" 2>/dev/null; then
+    printf '\n. "%s"\n' "$vp_env" >> "$profile"
+  fi
+done

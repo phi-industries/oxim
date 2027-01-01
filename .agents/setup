@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+export CI=true
+export VP_ENV_FORBIDDEN=1
+
+version=$(awk '$1 == "vite-plus:" { print $2; exit }' pnpm-workspace.yaml)
+if ! "$HOME/.local/share/vite-plus/bin/vp" --version 2>/dev/null | grep -Fx "vp v$version"; then
+  echo "Installing Vite+ ${version:?Missing vite-plus catalog version}"
+  time curl --compressed -fsSL https://vite.plus | VP_VERSION="$version" bash
+fi
+source "$HOME/.config/vite-plus/env"
+
+echo 'Installing workspace dependencies'
+time vp install --frozen-lockfile --prefer-offline
+
+echo 'Building Oxim packages'
+time vp run build

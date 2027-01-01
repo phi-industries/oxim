@@ -29,6 +29,8 @@ dist-ssr
 *.sln
 *.sw?
 
+.amp/portals/*
+
 # AI agent worktrees
 .claude/worktrees/
 !.vscode/

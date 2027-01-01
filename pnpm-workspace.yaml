@@ -6,24 +6,24 @@ packages:
 catalogMode: prefer
 
 catalog:
-  '@fontsource-variable/geist': ^5.3.1
-  '@fontsource-variable/geist-mono': ^5.3.1
-  '@lucide/vue': ^1.92.0
+  '@fontsource-variable/geist': ^6.0.2
+  '@fontsource-variable/geist-mono': ^6.0.2
+  '@lucide/vue': ^1.97.0
   '@pierre/highlights': ^0.7.0
-  '@vuesho/typescript': ^0.3.0
+  '@vuesho/typescript': ^0.4.0
   '@effect/tsgo': 0.78.0
   '@tobyngn/tsconfig': ^1.0.1
-  '@effect/platform-node': ^4.2.1
-  '@effect/vitest': ^4.2.1
-  '@napi-rs/image': ^1.16.1
+  '@effect/platform-node': ^4.2.3
+  '@effect/vitest': ^4.2.3
+  '@napi-rs/image': ^1.17.1
   '@types/node': ^22
-  effect: ^4.2.1
+  effect: ^4.2.3
   fontaine: ^1.1.1
   jiti: ^2.7.0
   picocolors: ^1.1.1
-  takumi-js: ^2.23.2
-  tegami: ^1.5.1
-  taze: ^21.3.0
+  takumi-js: ^2.26.1
+  tegami: ^1.7.0
+  taze: ^21.4.0
 
   vite: npm:@voidzero-dev/vite-plus-core@8.4.0
   vite-plus: 1.9.0

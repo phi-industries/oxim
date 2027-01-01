@@ -165,26 +165,26 @@ settings:
 catalogs:
   default:
     '@effect/platform-node':
-      specifier: ^4.2.1
-      version: 4.2.2
+      specifier: ^4.2.3
+      version: 4.2.3
     '@effect/tsgo':
       specifier: 0.78.0
       version: 0.78.0
     '@effect/vitest':
-      specifier: ^4.2.1
-      version: 4.2.2
+      specifier: ^4.2.3
+      version: 4.2.3
     '@fontsource-variable/geist':
-      specifier: ^5.3.1
-      version: 5.3.1
+      specifier: ^6.0.2
+      version: 6.0.2
     '@fontsource-variable/geist-mono':
-      specifier: ^5.3.1
-      version: 5.3.1
+      specifier: ^6.0.2
+      version: 6.0.2
     '@lucide/vue':
-      specifier: ^1.92.0
-      version: 1.92.0
+      specifier: ^1.97.0
+      version: 1.97.0
     '@napi-rs/image':
-      specifier: ^1.16.1
-      version: 1.16.1
+      specifier: ^1.17.1
+      version: 1.17.1
     '@pierre/highlights':
       specifier: ^0.7.0
       version: 0.7.0
@@ -195,11 +195,11 @@ catalogs:
       specifier: ^22
       version: 22.20.8
     '@vuesho/typescript':
-      specifier: ^0.3.0
-      version: 0.3.0
+      specifier: ^0.4.0
+      version: 0.4.0
     effect:
-      specifier: ^4.2.1
-      version: 4.2.1
+      specifier: ^4.2.3
+      version: 4.2.3
     fontaine:
       specifier: ^1.1.1
       version: 1.1.1
@@ -210,14 +210,14 @@ catalogs:
       specifier: ^1.1.1
       version: 1.1.1
     takumi-js:
-      specifier: ^2.23.2
-      version: 2.23.2
+      specifier: ^2.26.1
+      version: 2.26.1
     taze:
-      specifier: ^21.3.0
-      version: 21.3.0
+      specifier: ^21.4.0
+      version: 21.4.0
     tegami:
-      specifier: ^1.5.1
-      version: 1.5.1
+      specifier: ^1.7.0
+      version: 1.7.0
     vite:
       specifier: npm:@voidzero-dev/vite-plus-core@8.4.0
       version: 8.4.0
@@ -246,10 +246,10 @@ importers:
         version: 2.7.0
       taze:
         specifier: 'catalog:'
-        version: 21.3.0
+        version: 21.4.0
       tegami:
         specifier: 'catalog:'
-        version: 1.5.1
+        version: 1.7.0
       vite-plus:
         specifier: 'catalog:'
         version: 1.9.0(@astrojs/compiler-rs@0.5.2)(@types/node@22.20.8)(@vitest/ui@5.1.2)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)
@@ -258,13 +258,13 @@ importers:
     dependencies:
       '@fontsource-variable/geist':
         specifier: 'catalog:'
-        version: 5.3.1
+        version: 6.0.2
       '@fontsource-variable/geist-mono':
         specifier: 'catalog:'
-        version: 5.3.1
+        version: 6.0.2
       '@lucide/vue':
         specifier: 'catalog:'
-        version: 1.92.0(vue@3.5.48(typescript@6.0.3))
+        version: 1.97.0(vue@3.5.48(typescript@6.0.3))
       '@pierre/highlights':
         specifier: 'catalog:'
         version: 0.7.0
@@ -273,20 +273,20 @@ importers:
         version: 1.1.1(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1))(postcss@8.5.35)
       takumi-js:
         specifier: 'catalog:'
-        version: 2.23.2(csstype@3.2.4)(react@19.3.1)
+        version: 2.26.1(csstype@3.2.4)(react@19.3.1)
       vue:
         specifier: ^3.5.46
         version: 3.5.48(typescript@6.0.3)
       vuesho:
         specifier: ^0.3.2
-        version: 0.3.2(@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7)
+        version: 0.3.2(@lucide/vue@1.97.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.26.1(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7)
     devDependencies:
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.12
       '@vuesho/typescript':
         specifier: 'catalog:'
-        version: 0.3.0(@oxc-project/types@0.161.0)(typescript@6.0.3)(vue@3.5.48(typescript@6.0.3))(vuesho@0.3.2(@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7))
+        version: 0.4.0(vue@3.5.48(typescript@6.0.3))(vuesho@0.3.2(@lucide/vue@1.97.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.26.1(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7))
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -301,7 +301,7 @@ importers:
     dependencies:
       '@effect/platform-node':
         specifier: 'catalog:'
-        version: 4.2.2(effect@4.2.1)(redis@6.3.0(@node-rs/xxhash@1.7.8))
+        version: 4.2.3(effect@4.2.3)(redis@6.3.0(@node-rs/xxhash@1.7.8))
       '@oxim/core':
         specifier: workspace:*
         version: link:../../packages/core
@@ -310,7 +310,7 @@ importers:
         version: link:../../packages/utils
       effect:
         specifier: 'catalog:'
-        version: 4.2.1
+        version: 4.2.3
       picocolors:
         specifier: 'catalog:'
         version: 1.1.1
@@ -329,17 +329,17 @@ importers:
     dependencies:
       '@napi-rs/image':
         specifier: 'catalog:'
-        version: 1.16.1
+        version: 1.17.1
       effect:
         specifier: 'catalog:'
-        version: 4.2.1
+        version: 4.2.3
     devDependencies:
       '@effect/platform-node':
         specifier: 'catalog:'
-        version: 4.2.2(effect@4.2.1)(redis@6.3.0(@node-rs/xxhash@1.7.8))
+        version: 4.2.3(effect@4.2.3)(redis@6.3.0(@node-rs/xxhash@1.7.8))
       '@effect/vitest':
         specifier: 'catalog:'
-        version: 4.2.2(effect@4.2.1)(vitest@5.1.2)
+        version: 4.2.3(effect@4.2.3)(vitest@5.1.2)
       '@types/node':
         specifier: 'catalog:'
         version: 22.20.8
@@ -351,11 +351,11 @@ importers:
     dependencies:
       effect:
         specifier: 'catalog:'
-        version: 4.2.1
+        version: 4.2.3
     devDependencies:
       '@effect/vitest':
         specifier: 'catalog:'
-        version: 4.2.2(effect@4.2.1)(vitest@5.1.2)
+        version: 4.2.3(effect@4.2.3)(vitest@5.1.2)
       '@types/node':
         specifier: 'catalog:'
         version: 22.20.8
@@ -494,17 +494,17 @@ packages:
     resolution: {integrity: sha512-dlT1m5e/0yUL0kRNcQn7yGLVThkgbB0Ga/1AmfDDC/8ik6AIiSf2QLQO2zPYvefsHP0aFgxO93cVLCCfDp7kzQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@effect/platform-node-shared@4.2.2':
-    resolution: {integrity: sha512-Q61yhwkWlxfDVQnkl32talb9ZXkeE+Y9TL3l/3iOrpeaSyAz+s2m3HBKlcj9dREdtcaXc4C2IXmWpWkXw3HC5A==}
+  '@effect/platform-node-shared@4.2.3':
+    resolution: {integrity: sha512-fjg+9pUEB6X5c7LkWFNfah+g538nZa7t5dYcVCI4e/DGUn+MhARSEjx49lTtRDKzYn1RtvPZg0PG0vHxF86c+g==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
-      effect: ^4.2.2
+      effect: ^4.2.3
 
-  '@effect/platform-node@4.2.2':
-    resolution: {integrity: sha512-oZq3tVjlIdZrpBq7ZJs1t/HJwCXRqEWb9p3RI1rfNMiWCmiaohq2hSmXmTo3YxmvfFPfBWteCaJccdRuFJ86mQ==}
+  '@effect/platform-node@4.2.3':
+    resolution: {integrity: sha512-mxcz+0JjZeK0NMuyRHO8LYeqAhq+F9OnoBxEWgNaDNIYPa3SxJPGFXIZXR9vQBtoVRkQj39zse/S89hPXxFafg==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
-      effect: ^4.2.2
+      effect: ^4.2.3
       redis: '>=5.1.0 <7.0.0'
 
   '@effect/tsgo-darwin-arm64@0.78.0':
@@ -546,29 +546,29 @@ packages:
     resolution: {integrity: sha512-GuUyBmwZoyxvcdW7QRQWM0d1PJ4+UXQfwA3+E69J1TTP1MWS4/cfCD20B+i39l9J6wiDRX8JLOQJMQ2NmN1fug==}
     hasBin: true
 
-  '@effect/vitest@4.2.2':
-    resolution: {integrity: sha512-AGtOutaOrjsVsRKEcx+1cn8Q+uySJNGrXS30QlHWEs0RpphJ7oWw6Z8KC0oB2frQk/Te0zwwSBBcr307nvYpzw==}
+  '@effect/vitest@4.2.3':
+    resolution: {integrity: sha512-+CUFXhWGzpPxSqjBW+crPtbHO8DhjcjJJQY98I7wySjGnd/utzj02K2NkyD6aEmjitvtPejDdv0FYTXkFLZ5pw==}
     peerDependencies:
-      effect: ^4.2.2
+      effect: ^4.2.3
       vitest: '>=5.0.0 <6.0.0'
 
   '@emnapi/core@1.11.3':
     resolution: {integrity: sha512-zLpS5asjEb7lq8jYLq37N6XKaE41DIexlY1rF/z4/tIl3wo13Sqm28fRyfIsKZD+NZ8mM5RoKkpW/rBcuoSZSg==}
 
-  '@emnapi/core@2.0.0-beta.5':
-    resolution: {integrity: sha512-j/U3gt61ObgCsoGDK9A6BhfgSjQJXXliyUrwha3IS79Sx3RmH4f2vUR88L/YlPc9GoIr8CAL3hZUFEHCaNrt4w==}
+  '@emnapi/core@2.0.0-rc.2':
+    resolution: {integrity: sha512-m0Ll8UgdJRntJQAYnNBpAkEHBn/0f545xXlexSeC2FWsbkj54PRpT05McdnbAjVkhDj1UNdh+IlxGc3eIQJSkg==}
 
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
-  '@emnapi/runtime@2.0.0-beta.5':
-    resolution: {integrity: sha512-XqbnvERLB4xoVhldgwBW/PE6e0xJ0Kao4ZyauYBl11hTli0oefMnM+pb4nlo0XaEbSyMVcFhYDynTDunQVobnQ==}
+  '@emnapi/runtime@2.0.0-rc.2':
+    resolution: {integrity: sha512-p0atVHsdAigU5oPKLg3kZ1usjbzcsB8U1SoGihemUNC/nRGlDRrpYXXNr/qMjvOovmtUJmLbQmrr2J701AR6Pw==}
 
   '@emnapi/wasi-threads@1.2.3':
     resolution: {integrity: sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==}
 
-  '@emnapi/wasi-threads@2.3.0':
-    resolution: {integrity: sha512-fROxOJj+d7zgWn3oX53EV7ivZoHXQh6JxmtKKp5WmbiymusFC9aZSEujS1LjHHgxxCwxLhGn2Mtb+KknBq1ICw==}
+  '@emnapi/wasi-threads@2.3.1':
+    resolution: {integrity: sha512-Id9go1noq7noT7ry051p7iHCyh7aEdLMevCIg5nHzPwdTeUzTczgohU0kvwhAoyNy2B6UPoS3ra2Xyx6wiJITw==}
 
   '@floating-ui/core@1.8.0':
     resolution: {integrity: sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ==}
@@ -584,25 +584,17 @@ packages:
     peerDependencies:
       vue: '>=3.3.0'
 
-  '@fontsource-variable/geist-mono@5.3.1':
-    resolution: {integrity: sha512-v56FPkAweNYp/9XlfU2pTs+8nDAKDuP8VGyXty/95BDJjEuGftAY7sWQ58C7iQF2MXM4rL2zGlpzPDIEGJWebw==}
+  '@fontsource-variable/geist-mono@6.0.2':
+    resolution: {integrity: sha512-RP9ishAvx0A6oybL9Xw+r/BmeQH7uxGfstap9KNO9UkXc4Ces+yRRoO8vW+GgFl3juKSOE0rqUGarwi07ymJPw==}
 
-  '@fontsource-variable/geist@5.3.1':
-    resolution: {integrity: sha512-s87HOQJ5W0CjbcUleorSPFCZHs/P8i/a3Pl/OWU6U0LAKJAY01HuwVe2JRshu0agZCQnuf8SYDZDp0RuBWN38w==}
+  '@fontsource-variable/geist@6.0.2':
+    resolution: {integrity: sha512-3yIXCMJPy8zaLUpfw8CryHR5iM+QsVJ56BkYwpU603p3d/9m8IigayEo14uWswYzgs13+pZ3Z22BHyWCj/AdXA==}
 
   '@fumari/image-size@0.1.1':
     resolution: {integrity: sha512-iaiV2wyzJ4mW358NX4CX3yGit+WjKYzpaQ+rldK9BjL/5jFpeV6ruWnZVq7MEyMn3Gd0DLi8g/79NZAAQaGscw==}
 
-  '@fumari/oxc-wasm@0.1.0':
-    resolution: {integrity: sha512-ypWHoj4HlBPUtWHVbNTGJq05ttLuVhDg2CXOu3qeO7KLzFJLvbK6PLFrdvWdk7n0LO9cL50U7hd6gIGmbx0klg==}
-    peerDependencies:
-      '@oxc-project/types': '*'
-    peerDependenciesMeta:
-      '@oxc-project/types':
-        optional: true
-
-  '@henrygd/queue@1.2.0':
-    resolution: {integrity: sha512-jW/BLSTpcvExDhqJGxtIPgGr2O0IFF8XUNDwEbfCfhrXT8a4xztQ9Lv6U/vbYzYC0xVWn+3zv6YnLUh3bEFUKA==}
+  '@henrygd/queue@1.2.1':
+    resolution: {integrity: sha512-7cwj1aGKw/QROMIXBMZYLketKkFmeiEXyGu0EmnRkH4B8jPK/3nyubEAs3NbYpF3svT3qoJuKAR3JBp5mJAmQw==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -788,94 +780,94 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@lucide/vue@1.92.0':
-    resolution: {integrity: sha512-g37eh1FB/kEze7/wMzWtlugd/sbYkFN2mvSMARAP+ecpo0PdzA2MnazH/9VoE1kp01nedh4Nc5OYnbMGSO689Q==}
+  '@lucide/vue@1.97.0':
+    resolution: {integrity: sha512-jbQz+S0Qpt31jx9e3xLc8C7hQcEgjOHZbtmDfISCJ1yE2Cab99AptjeQ7YnzNSR3f4s8q9+jmRvsryatSxNJ3w==}
     peerDependencies:
       vue: '>=3.0.1'
 
-  '@napi-rs/image-android-arm64@1.16.1':
-    resolution: {integrity: sha512-KVZaofe1OrfpudxMFkclWfPThu+8bj7cp+4ZCzKZkelzqmQxwZTOBbxc1g6qx5ndj8vwb4kPbBpGRaU2om+rDQ==}
+  '@napi-rs/image-android-arm64@1.17.1':
+    resolution: {integrity: sha512-Q5wrMxbh0s1f8HmHD8pcEjYjCwvCHENtaLdQto/0UEp0bFeHyTMoEWES7y4eBaDj1h9zzappX3xgGG87SH8qvg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [android]
 
-  '@napi-rs/image-darwin-arm64@1.16.1':
-    resolution: {integrity: sha512-ScJaWVCROClt8j1qHqjSgFWiQKH0O06MPi0B5VOKMK3V59kbn15ptBb/DUz3BjlsAlhnIMfSiQct0MkEUDnApg==}
+  '@napi-rs/image-darwin-arm64@1.17.1':
+    resolution: {integrity: sha512-JVQeHsH9yg4QXTlcRoKEjx5shNYQf3RqI7bYBm7QJqkJSWK7uQHh5iKUAVDaTBb5JR1IEO3xZO35/xTAkn5OQw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@napi-rs/image-darwin-x64@1.16.1':
-    resolution: {integrity: sha512-+1IdJQu55uTK08RiPt71Q9Bggh0mTfrkReFT494L1pq09G4R8DL3oLevyy6Z5spBfoQP0WQmA8u3B5f/3mt9rw==}
+  '@napi-rs/image-darwin-x64@1.17.1':
+    resolution: {integrity: sha512-Km36xnprqQueZlwQDHHN2y73zwzHsVfrjATfbLAlVRrUBxCrdfDOzK+2irvnEaWZ/KPUBYeV8oPkUakP33FOKQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@napi-rs/image-freebsd-x64@1.16.1':
-    resolution: {integrity: sha512-wdFarSjbJ6oL/wXZhc0CnQg8sI/Cod+bQZMv2t6pDTkObKHpfu0Ww9J3/ECN8+vrUBOOJGzL6VdMbSM+B+ALkQ==}
+  '@napi-rs/image-freebsd-x64@1.17.1':
+    resolution: {integrity: sha512-EcAzuYNlBsv7DCq9fnFkU/HX/qxd5hDuMbcUtJ1Fh6k/bTwShPSpgqQafAdPm9i2qBT/7w4iHz0kqMuB8HvWlw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [freebsd]
 
-  '@napi-rs/image-linux-arm-gnueabihf@1.16.1':
-    resolution: {integrity: sha512-nF087SC7EWikoAfiqXNAJYkd6+QvqNgwjVoeTBchf0CFWaA+J26fNN6MC7DDYOtpGAScLq64J/WXA/hw/Yrf1Q==}
+  '@napi-rs/image-linux-arm-gnueabihf@1.17.1':
+    resolution: {integrity: sha512-ay+k5f5r7j6WU43yJPnBf1iAHho2bFe8fzPXTOEplRLtSpv5OutnRN3QWvpzD1Nx6m+gZxcBSPghAR9JgojuvA==}
     engines: {node: '>= 10'}
     cpu: [arm]
     os: [linux]
 
-  '@napi-rs/image-linux-arm64-gnu@1.16.1':
-    resolution: {integrity: sha512-87KDgpP/HtxK6pq3LZtiprCdWXEylu7HAUJnRPRmbRIJt8JbNySi77xmJmNIGAQ/YHOH81Z28gL16paKzTRtrA==}
+  '@napi-rs/image-linux-arm64-gnu@1.17.1':
+    resolution: {integrity: sha512-+L3RayV3yVr1nFUrhRosmsrHvHC1e7tlILJ3glas1gh5t57uFPNTfKtTkaZgTUZ0z3t0gU0IBVIP6wcX/yTXSQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@napi-rs/image-linux-arm64-musl@1.16.1':
-    resolution: {integrity: sha512-/H3WTkO5I6pXxzPPSdODPrZviTZ57xlmzxM4jSYdmDb4ZvOjLGhIJg6G9HDyTE9txxtY0rGs5ELY2yxAVvheEg==}
+  '@napi-rs/image-linux-arm64-musl@1.17.1':
+    resolution: {integrity: sha512-8IJl4uW/+zdFB1RsUblg2N59HjFJmdY3W0LDhZ+lUYInjlk8oH3fxenIkLLXZXkrnUdKIJZkz3BxhYemZT5jGA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@napi-rs/image-linux-x64-gnu@1.16.1':
-    resolution: {integrity: sha512-RVauaD33j6IkyvVczbLoRksM/3HJW/vY2OI0T9mYj2IZnZkqLHFFDpUB+e9vzNTzcochpGrAQsvZBiTNvdWxYw==}
+  '@napi-rs/image-linux-x64-gnu@1.17.1':
+    resolution: {integrity: sha512-ojEb+dmdcXVsZWKBcuaDbR0/JcRAqZfZf6Bele/W6tXkO3PH7KF6syJUMXyA2PBz/mLnKoWQySFiUODgg4nqtA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@napi-rs/image-linux-x64-musl@1.16.1':
-    resolution: {integrity: sha512-xRRCS/pbDTOxiUxm4kLnQxcrRf6QYYPgFu2ocw5aMLcJsc/xhew7kSCxByazUqPcOVlV3Gc/kAsuZvrR45tI6A==}
+  '@napi-rs/image-linux-x64-musl@1.17.1':
+    resolution: {integrity: sha512-hEvZvu4X5CBt9qNvHBvl64n36feRHaGd/8oxZ3+LXjqDR//rABkcE+ZXJKIbIHCW5rRpmOqiCmm16NhXZ3YiMQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@napi-rs/image-wasm32-wasi@1.16.1':
-    resolution: {integrity: sha512-WHV3Dqr0vhryMdKxKfQhrHTIc+eyF1IWNgrpohqfAu70FFnWTACHNQXkvWcW/KzrOE246P9nLEi2wSruRH53Hw==}
+  '@napi-rs/image-wasm32-wasi@1.17.1':
+    resolution: {integrity: sha512-RFrPYBsFzgIecYdrn2pNxpDnzTR0Ko67WFbTWxf7k+FfxQOGbOhM1KHwrJSo2Int56Uft9ao3PwScnnClqU6OA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     cpu: [wasm32]
 
-  '@napi-rs/image-win32-arm64-msvc@1.16.1':
-    resolution: {integrity: sha512-3NiOaXlmXSu2y+u7wCojInTJzXgQTm+kLhNszD/oPGxY52+9S84qBTVo5VrfSDdHjP9NNskiheEiKvAAk1v1+w==}
+  '@napi-rs/image-win32-arm64-msvc@1.17.1':
+    resolution: {integrity: sha512-2t33fOtMHYyGPwH0jL61XvuUzeI68NH1uicozdtzuu8je7Ue/c3OIytv7ycPt82N4yLdrdYV7Ud2VZJev2yjHw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@napi-rs/image-win32-ia32-msvc@1.16.1':
-    resolution: {integrity: sha512-i89PN8m4TPkkGcITDas2yfQai0QOWybU679E7ShF1DidYIHJEwT0ql/cd9XszyHVdEBqpxunYecIdh2Jr1wMbg==}
+  '@napi-rs/image-win32-ia32-msvc@1.17.1':
+    resolution: {integrity: sha512-8bQGCVBurgKANlSINIEo4lM0hfQB6IBbLcuTWxoC/SS4TQLR6uBxdBaW7DnS8PUgtj8VQLEnlA8iFsQERGrCPw==}
     engines: {node: '>= 10'}
     cpu: [ia32]
     os: [win32]
 
-  '@napi-rs/image-win32-x64-msvc@1.16.1':
-    resolution: {integrity: sha512-eNJ8FfJ+KRr476iT2sjbA5pRnukGBESe+Ze+Kokz+70azLEqNmvm1P5ZLwEmi0joXjhtYqBt+oMJDf87NSQqFQ==}
+  '@napi-rs/image-win32-x64-msvc@1.17.1':
+    resolution: {integrity: sha512-GtXwHCBXrW39CdCl7Yf24A0QeAqppwKe8N4Q7ZVMt/tdHwyZWJXow/+f6OVMxvWgkiCCEY9LwiF6Gq1d6gaOLA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
 
-  '@napi-rs/image@1.16.1':
-    resolution: {integrity: sha512-wByPIrz/IeenMP4WKZhw51CM1kBaFg4mKmDSuParaELXa1GjKqZ6WbN1JBH6yso0Qw0HRgCL1PYP1uLduF2xqA==}
+  '@napi-rs/image@1.17.1':
+    resolution: {integrity: sha512-RwaUaEh5ZiiJrvi67EvaeW2/BGzRrPhoDkDkR2C1KyX2A1uDCHebUBRBr3h88sP5e6+5qj77JC7TwZN8L7GFLw==}
     engines: {node: '>= 10'}
 
   '@napi-rs/wasm-runtime@1.3.0':
@@ -884,6 +876,13 @@ packages:
     peerDependencies:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
+
+  '@napi-rs/wasm-runtime@1.3.1':
+    resolution: {integrity: sha512-HwDMQm8QfcE7bkg1ufyYB6N+cQ6weleHcU7WDwqviUmO5NLdxQCVd+TSXuLuor5moiGiH74mYsJUNhyI21wjzQ==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
+    peerDependencies:
+      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6 || 2.0.0-rc.1
+      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6 || 2.0.0-rc.1
 
   '@node-rs/xxhash-android-arm-eabi@1.7.8':
     resolution: {integrity: sha512-dOwbmnDzULc5uRgbIvcrxDa7vGdk51GQVREcY98DdxTBd0lomRg/gqAR9ny/S533cD5QTRSvrK+q8KEJMqoG4w==}
@@ -1407,60 +1406,60 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@takumi-rs/core-darwin-arm64@2.23.2':
-    resolution: {integrity: sha512-Xf3dx53hFH2N9mLSrh0qm94nhzUbPtXr8AheGoahlY1BXaIync2iUs4C4psrm/AhHfcTenpYLMVA1o3M/GYZJg==}
+  '@takumi-rs/core-darwin-arm64@2.26.1':
+    resolution: {integrity: sha512-osqJ1bQeb5ntjno33uFZzirYYnz+V8rYGizPeycupsIqbi1usetfpug9FbsurGOezVmfjZ+apOuqk3aAnWZPdw==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [darwin]
 
-  '@takumi-rs/core-darwin-x64@2.23.2':
-    resolution: {integrity: sha512-m29oYIVdVNGLLwLxtrcP3RVrTwmXvUjEd+8QK/gySSFt+SVu7/8MshHO2YRU8TJzKko2/oBYRufSt7DGP0Tm7w==}
+  '@takumi-rs/core-darwin-x64@2.26.1':
+    resolution: {integrity: sha512-Y0TGgQ6YspEJ/I14/aW7+wpXEDkgLCPhN4TO/dk7Ux3+HSmRWrdYOgjrZMIniia2T8croLWtdAxHysotTizcsQ==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [darwin]
 
-  '@takumi-rs/core-linux-arm64-gnu@2.23.2':
-    resolution: {integrity: sha512-PDY6zFQFqHV9k4fEPXg9lx42edq67BlEv+nciguZhqS4v19EaT/VvnPWBUbi2g/m/FL/CnjaZ1CbLre+LJwTdw==}
+  '@takumi-rs/core-linux-arm64-gnu@2.26.1':
+    resolution: {integrity: sha512-dPOOJrb3mvwW2TniuK8EwOQaETubPD3sOk3yRE6aX+oGGcyUvvhvFM14ZhnV07jRPgp/87EGo6TzT0Ou6smgUg==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@takumi-rs/core-linux-arm64-musl@2.23.2':
-    resolution: {integrity: sha512-ulXrg880f6vDLk1nwwTWeMDvx56kMbS39wugcFpJ6LSxjdANlgkJ6wxvCvGjzfrEs0LNAgwCZwuGs2/J5Krj+A==}
+  '@takumi-rs/core-linux-arm64-musl@2.26.1':
+    resolution: {integrity: sha512-Fypp/ff2T8zMBszO937Reqm9nswdDVyfBcAmqC8h0AQgln63CSNpqc8TKFv3uDBefKCTeQj+bHY4nBl63nzOog==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@takumi-rs/core-linux-x64-gnu@2.23.2':
-    resolution: {integrity: sha512-U+qNOvmNBQ+mrY99NlJgU17B7a6maSifOgaR/i3c9ztJnWcQSb3rwCyGYKWRsFfCeGbYNIWWRYxloUvWULK1Pw==}
+  '@takumi-rs/core-linux-x64-gnu@2.26.1':
+    resolution: {integrity: sha512-Wb65rXejCghg4RJRcjYxHIWK1KI5/mvUvyPY7m/Vw6ut1n/eOWq1UX3I9rkLnOONBpeRwQ5ojnQXXDcp+Iojbg==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@takumi-rs/core-linux-x64-musl@2.23.2':
-    resolution: {integrity: sha512-IF2FHVahEUqg7c/MuYYDJ9e070/8AYu1BvHSWyauDlwzVQ7YN+TSyiizVqgk4dEROG/cW7VcjEqbG3InHn4geA==}
+  '@takumi-rs/core-linux-x64-musl@2.26.1':
+    resolution: {integrity: sha512-RbYDzhv7cIvhmpK4kyGQ9IwILgqxW4Bcorzsy0gM5TLSWFOO/RwiLa2ghbdTsrvxXiBXodpRglUnpnAimtNaag==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@takumi-rs/core-win32-arm64-msvc@2.23.2':
-    resolution: {integrity: sha512-1kjqq9m5hjS0FUiOskpRBIhqrwzIghPJWjeFQJtAipcNJJGZT/lLR81R9PhCVhNHC3R16KJ2Ht3kndVS96vxHA==}
+  '@takumi-rs/core-win32-arm64-msvc@2.26.1':
+    resolution: {integrity: sha512-yoYVfPAwRzEo17NGweYgkSNAZY7hh3CZzUR+Ln9LfGX/aWjQlvbrtzmkBtzCDceXuvXRutnR0b9psQdimoxQbw==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [win32]
 
-  '@takumi-rs/core-win32-x64-msvc@2.23.2':
-    resolution: {integrity: sha512-9ABJzXO1N+CTvfJCTtbWistMQJGl7kzCXS8zhX6/B6imkqveXB0B7aGeF7wTwM4ppsM6Y2Yo3mX9Tt5QJoJNHw==}
+  '@takumi-rs/core-win32-x64-msvc@2.26.1':
+    resolution: {integrity: sha512-JeG4YJBWS5ypqIOxOY2PvkrRp4dhe9J+JDV9Ir6GJB2MAqPkFmdZ8HxW87m7pyC+fZt6zdArG7Hpn5p/so90sw==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
 
-  '@takumi-rs/core@2.23.2':
-    resolution: {integrity: sha512-S5mhxJvi5Hv24XW6ZwcVctTuoe3t7OtBFQ9D1jQjvncGqmzW/fEBCidCqXbf7+hQUJ1Nr5ZFtTCieYIgHX3oBg==}
+  '@takumi-rs/core@2.26.1':
+    resolution: {integrity: sha512-CEdEi1okmwf7bXcBYqAxB6s5DuPr/ewBioC5Q1lG3EB7cbtJ+63L574fKpU+A1AqboR4fG0mFGg7dtoUulqjjQ==}
     engines: {node: '>=18'}
     peerDependencies:
       csstype: '*'
@@ -1468,8 +1467,8 @@ packages:
       csstype:
         optional: true
 
-  '@takumi-rs/helpers@2.23.2':
-    resolution: {integrity: sha512-eK30r0MMdpz6OSJPhY58bf3F9dA5ynUYMNKhwxDB7h2jaDWU6vOao05B17Qdx0b1EE+xf0zy2oZXFkJs1aimRg==}
+  '@takumi-rs/helpers@2.26.1':
+    resolution: {integrity: sha512-Cqt5J8A0Me2LslrjxX/z8q8ygJvy9sf1s/O/++g7WFXkx5b2f//p+NLlTGd7iNPwsLRc8qg5eP8Izb+HO0Mv/w==}
     engines: {node: '>=18'}
     peerDependencies:
       preact: ^10.0.0 || ^11.0.0
@@ -1480,8 +1479,8 @@ packages:
       react:
         optional: true
 
-  '@takumi-rs/wasm@2.23.2':
-    resolution: {integrity: sha512-xp/9eV3DUcVkX/ajA/N6Wx5MxJYP/qqN5KQSh2ieQ9FRDV/G+jOQytNd0qZvQo2hPwIqgdL8c1py8KtK/cyeLA==}
+  '@takumi-rs/wasm@2.26.1':
+    resolution: {integrity: sha512-eKo+B5KDDKiLXI/ehR2ntPlbhGVt/3An1XGFLDY4y5sYWwhYfJnJLRXM3LSSR9/Q8/zjQefKIwyZJYXrS9aN0Q==}
     engines: {node: '>=20.19'}
     peerDependencies:
       csstype: '*'
@@ -1565,6 +1564,9 @@ packages:
   '@tybys/wasm-util@0.10.4':
     resolution: {integrity: sha512-W3c4gRigFS0T/Ma4qIYF3GDAc5AQdHb1yL5znJT1Zv1YaD9Kitx656wBjvr19qbiosmZT8lWDM5BEMynUqX65A==}
 
+  '@tybys/wasm-util@0.11.3':
+    resolution: {integrity: sha512-XH2aTATkLWMdOSvCl33Ntplqo75WQThGtsY1Qo7Fw7tMVh4HimC06fVYlZnErRZbBUNvmK5caxo3CZJxyHTsiQ==}
+
   '@types/aria-query@5.0.4':
     resolution: {integrity: sha512-rfT93uj5s0PRL7EzccGMs3brplhcrghnDoV26NqKhCAS1hVo+WdNsPvE/yb6ilfr5hi2MEk6d5EWJTKdxg8jVw==}
 
@@ -1597,6 +1599,132 @@ packages:
 
   '@types/ws@8.18.2':
     resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
+
+  '@typescript/typescript-aix-ppc64@7.1.2':
+    resolution: {integrity: sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [ppc64]
+    os: [aix]
+
+  '@typescript/typescript-android-arm64@7.1.2':
+    resolution: {integrity: sha512-n2PyVOnlJtU4vqVxi2U3DknIcKjuGwGgXBiOjo3UOmF2isK3a14iZGTeNBjUZSGcmaU2t8OBuEXOtq3oPv5Iqw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [android]
+
+  '@typescript/typescript-darwin-arm64@7.1.2':
+    resolution: {integrity: sha512-ROVgh8dtipoZEPF/9iT0KXjmSYYqEvJkE0lZ04hCOXuJM7aaZk/cqorkjTTxTg5flNNmgTkinIMKLso7xsqQAA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@typescript/typescript-darwin-x64@7.1.2':
+    resolution: {integrity: sha512-M6lYqP/RRk/R7qhC1/1w529Ta9j+xPmPC07VVqJffPRDcSeV6gapFu3z6kpjv8pt5D3ukjjonG7OZ+6laa4A9Q==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@typescript/typescript-freebsd-arm64@7.1.2':
+    resolution: {integrity: sha512-HwXqnoIqGZw5Tqkg6rErOfs2LSsvQDJ1+QwoPVVVlS5UI9mUIc0/h+yAO6guvSn4gg9RqfcvxP2kcIIV4CxGGw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [freebsd]
+
+  '@typescript/typescript-freebsd-x64@7.1.2':
+    resolution: {integrity: sha512-rrb0b6dPAgqvLCu6/dz7+urwmnikpWlbo7f75GjZTL1yZzM0KTiDH3o+2uKorWW0U2+EoUHnzDxMKKWOFXB/0A==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@typescript/typescript-linux-arm64@7.1.2':
+    resolution: {integrity: sha512-zq0kYEeJC23DfgGqh8muxOJEAhNxbWpsHpjz1iSex7sO7mX5tGZsLPmIGQO7IkJPQYNLxSQRX4FHpvH094uT1w==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [linux]
+
+  '@typescript/typescript-linux-arm@7.1.2':
+    resolution: {integrity: sha512-FyanH4+/SarhqHEKDgTEObfKxoIWAlyMCwU37gAoZY9S3Fz6IOttqXQzL4QWac2hGZglbLw8RWyNiDcU9gGO0Q==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm]
+    os: [linux]
+
+  '@typescript/typescript-linux-loong64@7.1.2':
+    resolution: {integrity: sha512-0KSGwfqibTsLMvWZ7Y7jqZNeGYLpi8ckcbW9Ucm9/nuyIrbo305TcQcpDw0Cr+Mq5+LNnCLyYBjAsqtOb9q13w==}
+    engines: {node: '>=16.20.0'}
+    cpu: [loong64]
+    os: [linux]
+
+  '@typescript/typescript-linux-mips64el@7.1.2':
+    resolution: {integrity: sha512-XOOBsphHfdsTli6N7YE7NjkEVimdEABnlM1uebgI7nkmPJfJNjWcx9+y90UnKL/vY6w84XriVtClZySTb4VUTQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [mips64el]
+    os: [linux]
+
+  '@typescript/typescript-linux-ppc64@7.1.2':
+    resolution: {integrity: sha512-39qp4v0NxL4XMmTpFks6IMSgsDmJnXKXCF7X/QQav3saRdETDIqd2CVN+z3zr/h9xywlwSt3/d+Wf7lmcn3Yow==}
+    engines: {node: '>=16.20.0'}
+    cpu: [ppc64]
+    os: [linux]
+
+  '@typescript/typescript-linux-riscv64@7.1.2':
+    resolution: {integrity: sha512-DLoZiLLG20x0PijSJ6dNzxrrzyTNRSzxg5tJQitP1kUp7noNuaZgVR2LGBnv0/wZQzvTNJZZ1JY5Accsu5GLXQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@typescript/typescript-linux-s390x@7.1.2':
+    resolution: {integrity: sha512-QM2qw0r6ipAknjGP+MAudLz8A6AWOy+Omy0MI7sFGRfP4XqcHOStZLS4IQa24wyfB6IilEo0jBnEcBpmIcRwyQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [s390x]
+    os: [linux]
+
+  '@typescript/typescript-linux-x64@7.1.2':
+    resolution: {integrity: sha512-LSv/JtN5OWFCbptROBUlqgGaYF1f7oF8jDCvrZiGIUQJZZEfCWI6QPVzV3L/o8at0PavPSzrjVhfUPdpJvg0cg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [linux]
+
+  '@typescript/typescript-netbsd-arm64@7.1.2':
+    resolution: {integrity: sha512-SIdelBM3Ez7gnKRKX7E+G3amRZxOfFOXNBG1+ctQ2o1WwXu1xv9vFUJZMNtEphmAA+X/kn1qMICra3Ere6xnBw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [netbsd]
+
+  '@typescript/typescript-netbsd-x64@7.1.2':
+    resolution: {integrity: sha512-2ARc0RcV2C4ZMk5IGY2F7CwxQG109haDqKhW/ipjcqwcpirBA6Hsco80Fd1BEmEsEZZxRCNRsOTYDmry4hmvjg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [netbsd]
+
+  '@typescript/typescript-openbsd-arm64@7.1.2':
+    resolution: {integrity: sha512-7jGJg4ONS55EDZ1XM9NjAh8KMzs12d8Z5D9fNmXZCENUV9w9DsbTi6+tuJkZz+duv/2qwG4DN/uAjl/Hjld/mw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [openbsd]
+
+  '@typescript/typescript-openbsd-x64@7.1.2':
+    resolution: {integrity: sha512-9eVxgWWbFYKitj1QdWooGuGtkRi9/G0voRkavzDSofnCeKk66fGTRnpl77JoeQvrQURQu2NdbE6W+1giO6Mpnw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [openbsd]
+
+  '@typescript/typescript-sunos-x64@7.1.2':
+    resolution: {integrity: sha512-o38jupUDH8Q+JE1i8CKZU4Qo54LTmpwXec0zajQ9L/hxSR/C/9NRYWa1oTM5KOBIAiPKThx5zCWNs0UNEfIeLg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [sunos]
+
+  '@typescript/typescript-win32-arm64@7.1.2':
+    resolution: {integrity: sha512-rX04yghyJ/j+MHeTZ4tF+UEGxJd5ou3vN8/MhEP1HyiGwxDx+di6AWv7jfQppBW5L31d9eIraIgkI64SDwYiFA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@typescript/typescript-win32-x64@7.1.2':
+    resolution: {integrity: sha512-SNVdGaIOq1Ju3DwgbFp6ZgO3mLjR2Glav8VZkTVcfl3yrVVnU5XXKHLHzSNuuQzh/eB72A/+ekqeJ3vr8ofvgQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [win32]
 
   '@ungap/structured-clone@1.4.0':
     resolution: {integrity: sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ==}
@@ -1820,9 +1948,6 @@ packages:
   '@vue/compiler-ssr@3.5.48':
     resolution: {integrity: sha512-rxudMgbXZf8jf0/mUsCtEZd8i/M12aaShdDArimKTMq52saExdGsCR33yt7ylSJHwDFVF3WZp/IGnfRCAMFN1Q==}
 
-  '@vue/language-core@3.4.1':
-    resolution: {integrity: sha512-xY85jN20QD7ixRF0vKxm2LsQrD6zNHkP9uQe056lA1hm8JS92prpABJkeBI7NVm28FqlKv+xtvq6zrTMKsVcqw==}
-
   '@vue/language-core@3.4.5':
     resolution: {integrity: sha512-ct2Oil8j2jnVMcCvUPx2bfPMIl9HucOTsjGPHfR66AVUfQybFQPP+0mDgcp3/IPI7PbWyzj2glBY9oVEpldR2w==}
 
@@ -1841,13 +1966,12 @@ packages:
   '@vue/shared@3.5.48':
     resolution: {integrity: sha512-ikUHOOKXU+tw2kbPWqEh++rIOXac/ruO7RCEn+iQV0QrtwZUTdBrfmx+i54QyNXLMx5FKxtXcX8jJolwA1WVgw==}
 
-  '@vuesho/typescript@0.3.0':
-    resolution: {integrity: sha512-wTlE9XCYahqrLBO/KpaPxIpLAMYYeHYo4pRedaIl3R6O7Mf9EqQzWap/1e8wXnhQO/2f4XXcn5u6aFtgc+5BOA==}
+  '@vuesho/typescript@0.4.0':
+    resolution: {integrity: sha512-rLtARv8Do4hCHEuq+LnQkGWHwUtNHfhoQ9hW70BcsCspJoNHodfNdWl+rJpaZ3PKbZ28T/HLp95SUBo2aNZ5lQ==}
     engines: {node: '>=24'}
     peerDependencies:
-      typescript: ^6.0.0
       vue: ^3.5.0 || ^3.6.0-rc.15
-      vuesho: ^0.3.0
+      vuesho: ^0.4.0
 
   '@vueuse/core@14.4.0':
     resolution: {integrity: sha512-X4WHz1HlCzCBoYXesUkifzzWBAcZgXG8Fi5iNPQg/epdzOB3gu8Fawj3hvuwYR1nGcXGnvxwYYcUC/71++svtQ==}
@@ -1917,8 +2041,8 @@ packages:
     resolution: {integrity: sha512-Izi8RQcffqCeNVgFigKli1ssklIbpHnCYc6AknXGYoB6grJqyeby7jv12JUQgmTAnIDnbck1uxksT4dzN3PWBA==}
     engines: {node: '>=12'}
 
-  cac@7.1.0:
-    resolution: {integrity: sha512-LMDU/U2yA4IPIY8KT0NsNPWEYZvAMkbgyspxJ6btJaYV+WMDOHAZCmB0lsTObiHaRS1V/ztKAl7+TSkTqXyeoA==}
+  cac@7.1.1:
+    resolution: {integrity: sha512-8zc+h51HxpodKsA7L4PpBNd+9qlrfuUcyUDE5a793BJfN4NZgwk7v9NmrY3ptZ+Sk0+ToigxSzkb47AsEgyizw==}
     engines: {node: '>=20.19.0'}
 
   ccount@2.0.1:
@@ -1977,9 +2101,6 @@ packages:
     resolution: {integrity: sha512-0je+qPKHEMohvfRTCEo3CrPG6cAzAYgmzKyxRiYSSDkS6eGJdyVJm7WaYA5ECaAD9wLB2T4EEeymA5aFVcYXCA==}
     engines: {node: '>=6'}
 
-  destr@2.0.5:
-    resolution: {integrity: sha512-ugFTXCtDZunbzasqBxrK93Ik/DRYsO6S/fedkWEMKqt04xZ4csmnmwGDBAb07QWNaGMAmnTIemsYZCksjATwsA==}
-
   detect-libc@2.1.2:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
@@ -1990,8 +2111,8 @@ packages:
   dom-accessibility-api@0.5.16:
     resolution: {integrity: sha512-X7BJ2yElsnOJ30pZF4uIIDfBEVgF4XEBxL9Bxhy6dnrm5hkzqmsWHGTiHqRiITNhMyFLyAiWndIJP7Z1NTteDg==}
 
-  effect@4.2.1:
-    resolution: {integrity: sha512-8iAVVp7ERkoZ/UnvdLryTMv84qJZTdcBHDJgKuPWsfZNrIvcE+otuWtFeEXvobvCmJqoJ++V18Va7ZjNbF2+xw==}
+  effect@4.2.3:
+    resolution: {integrity: sha512-2PnV/2Esh4NoB315HaDO9XCQDoSOkIXjfcUXbdLfM+or8GG0qfKZD34Kk15t10nbotUvYfj1dbz2RgvWFs/XiA==}
 
   enhanced-resolve@5.26.0:
     resolution: {integrity: sha512-9vhedylFonb2YGogzUKX6+Ja72gOJbN1QHAqdrvqLwhdl/QWbKopzoUC9EbQNVsAns/bx/4uyqalrQAoy1IByw==}
@@ -2257,18 +2378,12 @@ packages:
     engines: {node: '>=22.22.0'}
     hasBin: true
 
-  node-fetch-native@1.6.7:
-    resolution: {integrity: sha512-g9yhqoedzIUm0nTnTqAQvueMPVOuIY16bqgAJJC8XOOubYFNwz6IER9qs0Gq2Xd0+CecCKFjtdDTMA4u4xG06Q==}
-
   obug@3.0.0:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
   ocache@0.3.2:
     resolution: {integrity: sha512-wu82jmgyoORtWMBZy6PvyJ8dBhtaOOhCwfRnSKBRbnSLht/RqNUs5WUzOxw5/IikJLMC9e+s1ReReZm4XbrNoQ==}
-
-  ofetch@1.5.1:
-    resolution: {integrity: sha512-2W4oUZlVaqAPAil6FUg/difl6YhqhUR7x2eZY4bQCko22UXg3hptq9KLQdqFClV+Wu85UX7hNtdGTngi/1BxcA==}
 
   ohash@2.0.12:
     resolution: {integrity: sha512-65S/5gk9YSsaRjcyf7Nfa6h/d3E8/1gslpXfI4W7Dxn/oap8IKRuNT5VXkLQ1YFKIEg4apRY4Pj6aiwFzrDdmw==}
@@ -2311,6 +2426,9 @@ packages:
         optional: true
       vite-plus:
         optional: true
+
+  package-manager-detector@1.11.0:
+    resolution: {integrity: sha512-HiGyGKQTLCkHDhTaAMMoxs72r4UeUPJrglRSTrj8QBCFcIQFJVU2jaEt2dMnZbiDFtg/ADjTjQRoXlX2uCrLEg==}
 
   package-manager-detector@1.9.0:
     resolution: {integrity: sha512-zAMfbta9nPA8AKkA4WdmNAT8R8s6Dk0/xwPsqNnRidMFcLo1YkLuPDTgs2f64XdzS8vbLNnoJ+uUIkgbz7oRHA==}
@@ -2439,20 +2557,20 @@ packages:
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
 
-  takumi-js@2.23.2:
-    resolution: {integrity: sha512-v5KVsaRrRtoNMdnfIic2V7dyC6F9Wiyh/57etP7br4iJtn0bPWWZGITH6yqFJznbDLqZWKo8RjsOCssrqrSXkA==}
+  takumi-js@2.26.1:
+    resolution: {integrity: sha512-7lQnN+vODz2CThch7Who+mSGd9+jW8KVZw/y+GPEYBd0Pg5ODQA8wcm9fdYTOEdrn1HZ0bgVgOVko9SwdGy3Lw==}
     engines: {node: '>=20.19'}
 
   tapable@2.3.3:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  taze@21.3.0:
-    resolution: {integrity: sha512-9l1x5+weSLJvxO0ImL8hIukVbmNSotTS0Fe47J8TRucL+3htVIzh53YRMqQldsqYXHsBH90bca3LoXN1cLV6Ng==}
+  taze@21.4.0:
+    resolution: {integrity: sha512-OdVYggI3FmdNMJF3kJ/Df6eRimGLyyS4NCeg5NTtJIFqGJ4AEZ5+0w+PhQ5ETpCkb4W6fgUtuBlkn+RPfhNV1w==}
     hasBin: true
 
-  tegami@1.5.1:
-    resolution: {integrity: sha512-Isq/sny3bAzzPSB3nIsO0e7Kg/xAoznrQffWnbvpD7cCX2YPe3lbO+40gOrjGklNTn5cxekVYUog8pts67PSGQ==}
+  tegami@1.7.0:
+    resolution: {integrity: sha512-bXLKB1TFGLa3rQzfMXFqToYcv24ky1qVjIwFdNKn6Aqqt3SBudJsezj9tZvqaXnXIursPjC1CRLBcT2o5bkHmA==}
 
   tiny-inflate@1.0.3:
     resolution: {integrity: sha512-pkY1fj1cKHb2seWDy0B16HeWyczlJA9/WW3u3c4z/NiWDsO3DOU5D7nhTLE9CF0yXv/QZFY7sEJmj24dK+Rrqw==}
@@ -2463,6 +2581,10 @@ packages:
 
   tinyexec@1.3.1:
     resolution: {integrity: sha512-GCvB3aoys96IuDFBMcTB46JOR6mdMtAToqwiW8JlWhsoh1mhHi/xn9ss/Dg7N555GiJyEt2qzoG/NHCwM6h1EA==}
+    engines: {node: '>=18'}
+
+  tinyexec@1.6.0:
+    resolution: {integrity: sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -2497,11 +2619,13 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
+  typescript@7.1.2:
+    resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
+    engines: {node: '>=16.20.0'}
+    hasBin: true
+
   uc.micro@3.0.0:
     resolution: {integrity: sha512-U3PppEkleoTnIfi8BozMx3yju3qc/L6SwqWo2Sw+54PX+PX0q9I+r1Um5HCmqD7n9VDX5/v3vQH/AjA6deDdtw==}
-
-  ufo@1.6.4:
-    resolution: {integrity: sha512-JFNbkD1Svwe0KvGi8GOeLcP4kAWQ609twvCdcHxq1oSL8svv39ZuSvajcD8B+5D0eL4+s1Is2D/O6KN3qcTeRA==}
 
   unconfig-core@7.5.0:
     resolution: {integrity: sha512-Su3FauozOGP44ZmKdHy2oE6LPjk51M/TRRjHv2HNCWiDvfvCoxC2lno6jevMA91MYAdCdwP05QnWdWpSbncX/w==}
@@ -2662,14 +2786,6 @@ packages:
 
   vscode-uri@3.2.0:
     resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
-
-  vue-component-meta@3.4.1:
-    resolution: {integrity: sha512-sio/QRygJNrAYshKPhWgvZsG0/BSo+5PkXTIP6xutyZNxBViuQk/kb+3SZ+Tt4KHkPt20XIpYyZYe/GgB2YiQA==}
-    peerDependencies:
-      typescript: '*'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
 
   vue-tsc@3.4.5:
     resolution: {integrity: sha512-I3As5DheoUeJUKLnDMHDTmg6TlF4M8g2zdSiUy6XVTLnG3pwrcJaL7NTp0VI8nM95aFgVeJiLHwNqjgv0KjKmw==}
@@ -2871,19 +2987,19 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 1.0.5
 
-  '@effect/platform-node-shared@4.2.2(effect@4.2.1)':
+  '@effect/platform-node-shared@4.2.3(effect@4.2.3)':
     dependencies:
       '@types/ws': 8.18.2
-      effect: 4.2.1
+      effect: 4.2.3
       ws: 8.23.2
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@4.2.2(effect@4.2.1)(redis@6.3.0(@node-rs/xxhash@1.7.8))':
+  '@effect/platform-node@4.2.3(effect@4.2.3)(redis@6.3.0(@node-rs/xxhash@1.7.8))':
     dependencies:
-      '@effect/platform-node-shared': 4.2.2(effect@4.2.1)
-      effect: 4.2.1
+      '@effect/platform-node-shared': 4.2.3(effect@4.2.3)
+      effect: 4.2.3
       redis: 6.3.0(@node-rs/xxhash@1.7.8)
       undici: 8.14.1
     transitivePeerDependencies:
@@ -2921,9 +3037,9 @@ snapshots:
       '@effect/tsgo-win32-arm64': 0.78.0
       '@effect/tsgo-win32-x64': 0.78.0
 
-  '@effect/vitest@4.2.2(effect@4.2.1)(vitest@5.1.2)':
+  '@effect/vitest@4.2.3(effect@4.2.3)(vitest@5.1.2)':
     dependencies:
-      effect: 4.2.1
+      effect: 4.2.3
       vitest: 5.1.2(@types/node@22.20.8)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@22.20.8)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1)
 
   '@emnapi/core@1.11.3':
@@ -2932,10 +3048,9 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@emnapi/core@2.0.0-beta.5':
+  '@emnapi/core@2.0.0-rc.2':
     dependencies:
-      '@emnapi/wasi-threads': 2.3.0
-      tslib: 2.8.1
+      '@emnapi/wasi-threads': 2.3.1
     optional: true
 
   '@emnapi/runtime@1.11.3':
@@ -2943,9 +3058,7 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@emnapi/runtime@2.0.0-beta.5':
-    dependencies:
-      tslib: 2.8.1
+  '@emnapi/runtime@2.0.0-rc.2':
     optional: true
 
   '@emnapi/wasi-threads@1.2.3':
@@ -2953,9 +3066,7 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@emnapi/wasi-threads@2.3.0':
-    dependencies:
-      tslib: 2.8.1
+  '@emnapi/wasi-threads@2.3.1':
     optional: true
 
   '@floating-ui/core@1.8.0':
@@ -2975,17 +3086,13 @@ snapshots:
       '@floating-ui/utils': 0.2.12
       vue: 3.5.48(typescript@6.0.3)
 
-  '@fontsource-variable/geist-mono@5.3.1': {}
+  '@fontsource-variable/geist-mono@6.0.2': {}
 
-  '@fontsource-variable/geist@5.3.1': {}
+  '@fontsource-variable/geist@6.0.2': {}
 
   '@fumari/image-size@0.1.1': {}
 
-  '@fumari/oxc-wasm@0.1.0(@oxc-project/types@0.161.0)':
-    optionalDependencies:
-      '@oxc-project/types': 0.161.0
-
-  '@henrygd/queue@1.2.0': {}
+  '@henrygd/queue@1.2.1': {}
 
   '@img/colour@1.1.0':
     optional: true
@@ -3121,68 +3228,68 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3))':
+  '@lucide/vue@1.97.0(vue@3.5.48(typescript@6.0.3))':
     dependencies:
       vue: 3.5.48(typescript@6.0.3)
 
-  '@napi-rs/image-android-arm64@1.16.1':
+  '@napi-rs/image-android-arm64@1.17.1':
     optional: true
 
-  '@napi-rs/image-darwin-arm64@1.16.1':
+  '@napi-rs/image-darwin-arm64@1.17.1':
     optional: true
 
-  '@napi-rs/image-darwin-x64@1.16.1':
+  '@napi-rs/image-darwin-x64@1.17.1':
     optional: true
 
-  '@napi-rs/image-freebsd-x64@1.16.1':
+  '@napi-rs/image-freebsd-x64@1.17.1':
     optional: true
 
-  '@napi-rs/image-linux-arm-gnueabihf@1.16.1':
+  '@napi-rs/image-linux-arm-gnueabihf@1.17.1':
     optional: true
 
-  '@napi-rs/image-linux-arm64-gnu@1.16.1':
+  '@napi-rs/image-linux-arm64-gnu@1.17.1':
     optional: true
 
-  '@napi-rs/image-linux-arm64-musl@1.16.1':
+  '@napi-rs/image-linux-arm64-musl@1.17.1':
     optional: true
 
-  '@napi-rs/image-linux-x64-gnu@1.16.1':
+  '@napi-rs/image-linux-x64-gnu@1.17.1':
     optional: true
 
-  '@napi-rs/image-linux-x64-musl@1.16.1':
+  '@napi-rs/image-linux-x64-musl@1.17.1':
     optional: true
 
-  '@napi-rs/image-wasm32-wasi@1.16.1':
+  '@napi-rs/image-wasm32-wasi@1.17.1':
     dependencies:
-      '@emnapi/core': 2.0.0-beta.5
-      '@emnapi/runtime': 2.0.0-beta.5
-      '@napi-rs/wasm-runtime': 1.3.0(@emnapi/core@2.0.0-beta.5)(@emnapi/runtime@2.0.0-beta.5)
+      '@emnapi/core': 2.0.0-rc.2
+      '@emnapi/runtime': 2.0.0-rc.2
+      '@napi-rs/wasm-runtime': 1.3.1(@emnapi/core@2.0.0-rc.2)(@emnapi/runtime@2.0.0-rc.2)
     optional: true
 
-  '@napi-rs/image-win32-arm64-msvc@1.16.1':
+  '@napi-rs/image-win32-arm64-msvc@1.17.1':
     optional: true
 
-  '@napi-rs/image-win32-ia32-msvc@1.16.1':
+  '@napi-rs/image-win32-ia32-msvc@1.17.1':
     optional: true
 
-  '@napi-rs/image-win32-x64-msvc@1.16.1':
+  '@napi-rs/image-win32-x64-msvc@1.17.1':
     optional: true
 
-  '@napi-rs/image@1.16.1':
+  '@napi-rs/image@1.17.1':
     optionalDependencies:
-      '@napi-rs/image-android-arm64': 1.16.1
-      '@napi-rs/image-darwin-arm64': 1.16.1
-      '@napi-rs/image-darwin-x64': 1.16.1
-      '@napi-rs/image-freebsd-x64': 1.16.1
-      '@napi-rs/image-linux-arm-gnueabihf': 1.16.1
-      '@napi-rs/image-linux-arm64-gnu': 1.16.1
-      '@napi-rs/image-linux-arm64-musl': 1.16.1
-      '@napi-rs/image-linux-x64-gnu': 1.16.1
-      '@napi-rs/image-linux-x64-musl': 1.16.1
-      '@napi-rs/image-wasm32-wasi': 1.16.1
-      '@napi-rs/image-win32-arm64-msvc': 1.16.1
-      '@napi-rs/image-win32-ia32-msvc': 1.16.1
-      '@napi-rs/image-win32-x64-msvc': 1.16.1
+      '@napi-rs/image-android-arm64': 1.17.1
+      '@napi-rs/image-darwin-arm64': 1.17.1
+      '@napi-rs/image-darwin-x64': 1.17.1
+      '@napi-rs/image-freebsd-x64': 1.17.1
+      '@napi-rs/image-linux-arm-gnueabihf': 1.17.1
+      '@napi-rs/image-linux-arm64-gnu': 1.17.1
+      '@napi-rs/image-linux-arm64-musl': 1.17.1
+      '@napi-rs/image-linux-x64-gnu': 1.17.1
+      '@napi-rs/image-linux-x64-musl': 1.17.1
+      '@napi-rs/image-wasm32-wasi': 1.17.1
+      '@napi-rs/image-win32-arm64-msvc': 1.17.1
+      '@napi-rs/image-win32-ia32-msvc': 1.17.1
+      '@napi-rs/image-win32-x64-msvc': 1.17.1
 
   '@napi-rs/wasm-runtime@1.3.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
     dependencies:
@@ -3191,11 +3298,11 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@napi-rs/wasm-runtime@1.3.0(@emnapi/core@2.0.0-beta.5)(@emnapi/runtime@2.0.0-beta.5)':
+  '@napi-rs/wasm-runtime@1.3.1(@emnapi/core@2.0.0-rc.2)(@emnapi/runtime@2.0.0-rc.2)':
     dependencies:
-      '@emnapi/core': 2.0.0-beta.5
-      '@emnapi/runtime': 2.0.0-beta.5
-      '@tybys/wasm-util': 0.10.4
+      '@emnapi/core': 2.0.0-rc.2
+      '@emnapi/runtime': 2.0.0-rc.2
+      '@tybys/wasm-util': 0.11.3
     optional: true
 
   '@node-rs/xxhash-android-arm-eabi@1.7.8':
@@ -3526,54 +3633,54 @@ snapshots:
       tailwindcss: 4.3.5
       vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1)'
 
-  '@takumi-rs/core-darwin-arm64@2.23.2':
+  '@takumi-rs/core-darwin-arm64@2.26.1':
     optional: true
 
-  '@takumi-rs/core-darwin-x64@2.23.2':
+  '@takumi-rs/core-darwin-x64@2.26.1':
     optional: true
 
-  '@takumi-rs/core-linux-arm64-gnu@2.23.2':
+  '@takumi-rs/core-linux-arm64-gnu@2.26.1':
     optional: true
 
-  '@takumi-rs/core-linux-arm64-musl@2.23.2':
+  '@takumi-rs/core-linux-arm64-musl@2.26.1':
     optional: true
 
-  '@takumi-rs/core-linux-x64-gnu@2.23.2':
+  '@takumi-rs/core-linux-x64-gnu@2.26.1':
     optional: true
 
-  '@takumi-rs/core-linux-x64-musl@2.23.2':
+  '@takumi-rs/core-linux-x64-musl@2.26.1':
     optional: true
 
-  '@takumi-rs/core-win32-arm64-msvc@2.23.2':
+  '@takumi-rs/core-win32-arm64-msvc@2.26.1':
     optional: true
 
-  '@takumi-rs/core-win32-x64-msvc@2.23.2':
+  '@takumi-rs/core-win32-x64-msvc@2.26.1':
     optional: true
 
-  '@takumi-rs/core@2.23.2(csstype@3.2.4)(react@19.3.1)':
+  '@takumi-rs/core@2.26.1(csstype@3.2.4)(react@19.3.1)':
     dependencies:
-      '@takumi-rs/helpers': 2.23.2(react@19.3.1)
+      '@takumi-rs/helpers': 2.26.1(react@19.3.1)
     optionalDependencies:
-      '@takumi-rs/core-darwin-arm64': 2.23.2
-      '@takumi-rs/core-darwin-x64': 2.23.2
-      '@takumi-rs/core-linux-arm64-gnu': 2.23.2
-      '@takumi-rs/core-linux-arm64-musl': 2.23.2
-      '@takumi-rs/core-linux-x64-gnu': 2.23.2
-      '@takumi-rs/core-linux-x64-musl': 2.23.2
-      '@takumi-rs/core-win32-arm64-msvc': 2.23.2
-      '@takumi-rs/core-win32-x64-msvc': 2.23.2
+      '@takumi-rs/core-darwin-arm64': 2.26.1
+      '@takumi-rs/core-darwin-x64': 2.26.1
+      '@takumi-rs/core-linux-arm64-gnu': 2.26.1
+      '@takumi-rs/core-linux-arm64-musl': 2.26.1
+      '@takumi-rs/core-linux-x64-gnu': 2.26.1
+      '@takumi-rs/core-linux-x64-musl': 2.26.1
+      '@takumi-rs/core-win32-arm64-msvc': 2.26.1
+      '@takumi-rs/core-win32-x64-msvc': 2.26.1
       csstype: 3.2.4
     transitivePeerDependencies:
       - preact
       - react
 
-  '@takumi-rs/helpers@2.23.2(react@19.3.1)':
+  '@takumi-rs/helpers@2.26.1(react@19.3.1)':
     optionalDependencies:
       react: 19.3.1
 
-  '@takumi-rs/wasm@2.23.2(csstype@3.2.4)(react@19.3.1)':
+  '@takumi-rs/wasm@2.26.1(csstype@3.2.4)(react@19.3.1)':
     dependencies:
-      '@takumi-rs/helpers': 2.23.2(react@19.3.1)
+      '@takumi-rs/helpers': 2.26.1(react@19.3.1)
     optionalDependencies:
       csstype: 3.2.4
     transitivePeerDependencies:
@@ -3633,6 +3740,9 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
+  '@tybys/wasm-util@0.11.3':
+    optional: true
+
   '@types/aria-query@5.0.4': {}
 
   '@types/chai@5.2.3':
@@ -3670,6 +3780,69 @@ snapshots:
   '@types/ws@8.18.2':
     dependencies:
       '@types/node': 22.20.8
+
+  '@typescript/typescript-aix-ppc64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-android-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-darwin-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-darwin-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-freebsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-freebsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-arm@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-loong64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-mips64el@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-ppc64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-riscv64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-s390x@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-netbsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-netbsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-openbsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-openbsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-sunos-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-win32-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-win32-x64@7.1.2':
+    optional: true
 
   '@ungap/structured-clone@1.4.0':
     optional: true
@@ -3894,6 +4067,7 @@ snapshots:
   '@volar/language-core@2.4.33':
     dependencies:
       '@volar/source-map': 2.4.33
+    optional: true
 
   '@volar/language-core@2.5.0-alpha.3':
     dependencies:
@@ -3907,6 +4081,7 @@ snapshots:
       vscode-uri: 3.2.0
     optionalDependencies:
       typescript: 6.0.3
+    optional: true
 
   '@volar/language-service@2.5.0-alpha.3(typescript@6.0.3)':
     dependencies:
@@ -3917,7 +4092,8 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  '@volar/source-map@2.4.33': {}
+  '@volar/source-map@2.4.33':
+    optional: true
 
   '@volar/source-map@2.5.0-alpha.3': {}
 
@@ -3929,6 +4105,7 @@ snapshots:
       vscode-uri: 3.2.0
     optionalDependencies:
       typescript: 6.0.3
+    optional: true
 
   '@volar/typescript@2.5.0-alpha.3(typescript@6.0.3)':
     dependencies:
@@ -3969,16 +4146,6 @@ snapshots:
       '@vue/compiler-dom': 3.5.48
       '@vue/shared': 3.5.48
 
-  '@vue/language-core@3.4.1':
-    dependencies:
-      '@volar/language-core': 2.4.33
-      '@vue/compiler-dom': 3.5.48
-      '@vue/shared': 3.5.48
-      alien-signals: 3.2.1
-      muggle-string: 0.4.1
-      path-browserify: 1.0.1
-      picomatch: 4.0.7
-
   '@vue/language-core@3.4.5':
     dependencies:
       '@volar/language-core': 2.5.0-alpha.3
@@ -4014,15 +4181,11 @@ snapshots:
 
   '@vue/shared@3.5.48': {}
 
-  '@vuesho/typescript@0.3.0(@oxc-project/types@0.161.0)(typescript@6.0.3)(vue@3.5.48(typescript@6.0.3))(vuesho@0.3.2(@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7))':
+  '@vuesho/typescript@0.4.0(vue@3.5.48(typescript@6.0.3))(vuesho@0.3.2(@lucide/vue@1.97.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.26.1(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7))':
     dependencies:
-      '@fumari/oxc-wasm': 0.1.0(@oxc-project/types@0.161.0)
-      typescript: 6.0.3
+      typescript: 7.1.2
       vue: 3.5.48(typescript@6.0.3)
-      vue-component-meta: 3.4.1(typescript@6.0.3)
-      vuesho: 0.3.2(@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7)
-    transitivePeerDependencies:
-      - '@oxc-project/types'
+      vuesho: 0.3.2(@lucide/vue@1.97.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.26.1(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7)
 
   '@vueuse/core@14.4.0(vue@3.5.48(typescript@6.0.3))':
     dependencies:
@@ -4073,7 +4236,7 @@ snapshots:
 
   assertion-error@2.0.1: {}
 
-  cac@7.1.0: {}
+  cac@7.1.1: {}
 
   ccount@2.0.1:
     optional: true
@@ -4116,8 +4279,6 @@ snapshots:
 
   dequal@2.0.3: {}
 
-  destr@2.0.5: {}
-
   detect-libc@2.1.2: {}
 
   devlop@1.1.0:
@@ -4127,7 +4288,7 @@ snapshots:
 
   dom-accessibility-api@0.5.16: {}
 
-  effect@4.2.1: {}
+  effect@4.2.3: {}
 
   enhanced-resolve@5.26.0:
     dependencies:
@@ -4379,17 +4540,9 @@ snapshots:
       rou3: 1.0.0
       srvx: 1.0.10
 
-  node-fetch-native@1.6.7: {}
-
   obug@3.0.0: {}
 
   ocache@0.3.2: {}
-
-  ofetch@1.5.1:
-    dependencies:
-      destr: 2.0.5
-      node-fetch-native: 1.6.7
-      ufo: 1.6.4
 
   ohash@2.0.12: {}
 
@@ -4455,6 +4608,8 @@ snapshots:
       '@oxlint/binding-win32-ia32-msvc': 1.96.0
       '@oxlint/binding-win32-x64-msvc': 1.96.0
       vite-plus: 1.9.0(@astrojs/compiler-rs@0.5.2)(@types/node@22.20.8)(@vitest/ui@5.1.2)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.1)
+
+  package-manager-detector@1.11.0: {}
 
   package-manager-detector@1.9.0: {}
 
@@ -4619,11 +4774,11 @@ snapshots:
 
   tailwindcss@4.3.5: {}
 
-  takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1):
+  takumi-js@2.26.1(csstype@3.2.4)(react@19.3.1):
     dependencies:
-      '@takumi-rs/core': 2.23.2(csstype@3.2.4)(react@19.3.1)
-      '@takumi-rs/helpers': 2.23.2(react@19.3.1)
-      '@takumi-rs/wasm': 2.23.2(csstype@3.2.4)(react@19.3.1)
+      '@takumi-rs/core': 2.26.1(csstype@3.2.4)(react@19.3.1)
+      '@takumi-rs/helpers': 2.26.1(react@19.3.1)
+      '@takumi-rs/wasm': 2.26.1(csstype@3.2.4)(react@19.3.1)
     transitivePeerDependencies:
       - csstype
       - preact
@@ -4631,24 +4786,23 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  taze@21.3.0:
+  taze@21.4.0:
     dependencies:
       '@antfu/ni': 30.6.0
-      '@henrygd/queue': 1.2.0
-      cac: 7.1.0
+      '@henrygd/queue': 1.2.1
+      cac: 7.1.1
       obug: 3.0.0
-      ofetch: 1.5.1
-      package-manager-detector: 1.9.0
+      package-manager-detector: 1.11.0
       pathe: 2.0.3
       pnpm-workspace-yaml: 1.9.1
       restore-cursor: 5.1.0
-      tinyexec: 1.3.1
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
       unconfig: 7.5.0
       verkit: 0.5.0
       yaml: 2.9.1
 
-  tegami@1.5.1:
+  tegami@1.7.0:
     dependencies:
       '@clack/prompts': 1.8.1
       '@rainbowatcher/toml-edit-js': 0.6.5
@@ -4662,6 +4816,8 @@ snapshots:
   tinybench@6.2.5: {}
 
   tinyexec@1.3.1: {}
+
+  tinyexec@1.6.0: {}
 
   tinyglobby@0.2.17:
     dependencies:
@@ -4692,9 +4848,31 @@ snapshots:
 
   typescript@6.0.3: {}
 
-  uc.micro@3.0.0: {}
+  typescript@7.1.2:
+    optionalDependencies:
+      '@typescript/typescript-aix-ppc64': 7.1.2
+      '@typescript/typescript-android-arm64': 7.1.2
+      '@typescript/typescript-darwin-arm64': 7.1.2
+      '@typescript/typescript-darwin-x64': 7.1.2
+      '@typescript/typescript-freebsd-arm64': 7.1.2
+      '@typescript/typescript-freebsd-x64': 7.1.2
+      '@typescript/typescript-linux-arm': 7.1.2
+      '@typescript/typescript-linux-arm64': 7.1.2
+      '@typescript/typescript-linux-loong64': 7.1.2
+      '@typescript/typescript-linux-mips64el': 7.1.2
+      '@typescript/typescript-linux-ppc64': 7.1.2
+      '@typescript/typescript-linux-riscv64': 7.1.2
+      '@typescript/typescript-linux-s390x': 7.1.2
+      '@typescript/typescript-linux-x64': 7.1.2
+      '@typescript/typescript-netbsd-arm64': 7.1.2
+      '@typescript/typescript-netbsd-x64': 7.1.2
+      '@typescript/typescript-openbsd-arm64': 7.1.2
+      '@typescript/typescript-openbsd-x64': 7.1.2
+      '@typescript/typescript-sunos-x64': 7.1.2
+      '@typescript/typescript-win32-arm64': 7.1.2
+      '@typescript/typescript-win32-x64': 7.1.2
 
-  ufo@1.6.4: {}
+  uc.micro@3.0.0: {}
 
   unconfig-core@7.5.0:
     dependencies:
@@ -4874,7 +5052,8 @@ snapshots:
 
   vscode-jsonrpc@8.2.0: {}
 
-  vscode-jsonrpc@9.0.3: {}
+  vscode-jsonrpc@9.0.3:
+    optional: true
 
   vscode-languageserver-protocol@3.17.5:
     dependencies:
@@ -4885,22 +5064,16 @@ snapshots:
     dependencies:
       vscode-jsonrpc: 9.0.3
       vscode-languageserver-types: 3.18.4
+    optional: true
 
   vscode-languageserver-textdocument@1.0.15: {}
 
   vscode-languageserver-types@3.17.5: {}
 
-  vscode-languageserver-types@3.18.4: {}
+  vscode-languageserver-types@3.18.4:
+    optional: true
 
   vscode-uri@3.2.0: {}
-
-  vue-component-meta@3.4.1(typescript@6.0.3):
-    dependencies:
-      '@volar/typescript': 2.4.33(typescript@6.0.3)
-      '@vue/language-core': 3.4.1
-      path-browserify: 1.0.1
-    optionalDependencies:
-      typescript: 6.0.3
 
   vue-tsc@3.4.5(typescript@6.0.3):
     dependencies:
@@ -4918,7 +5091,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  vuesho@0.3.2(@lucide/vue@1.92.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.23.2(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7):
+  vuesho@0.3.2(@lucide/vue@1.97.0(vue@3.5.48(typescript@6.0.3)))(@shikijs/types@4.6.0)(@types/hast@3.0.5)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@volar/typescript@2.4.33(typescript@6.0.3))(jiti@2.7.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1))(crossws@0.4.17(srvx@1.0.10))(ocache@0.3.2)(sharp@0.35.5(@types/node@26.6.12))(shiki@4.6.0)(takumi-js@2.26.1(csstype@3.2.4)(react@19.3.1))(vue@3.5.48(typescript@6.0.3))(zod@4.6.7):
     dependencies:
       '@fumari/image-size': 0.1.1
       '@pierre/highlights': 0.6.0
@@ -4943,12 +5116,12 @@ snapshots:
       vue: 3.5.48(typescript@6.0.3)
       yaml: 2.9.1
     optionalDependencies:
-      '@lucide/vue': 1.92.0(vue@3.5.48(typescript@6.0.3))
+      '@lucide/vue': 1.97.0(vue@3.5.48(typescript@6.0.3))
       '@shikijs/types': 4.6.0
       '@types/hast': 3.0.5
       sharp: 0.35.5(@types/node@26.6.12)
       shiki: 4.6.0
-      takumi-js: 2.23.2(csstype@3.2.4)(react@19.3.1)
+      takumi-js: 2.26.1(csstype@3.2.4)(react@19.3.1)
       zod: 4.6.7
     transitivePeerDependencies:
       - crossws
